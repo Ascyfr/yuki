@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://yukii-ai.vercel.app/"><strong>Meet Yuki ↗</strong></a>
+  <a href="https://yukii-ai.vercel.app/"><strong>Meet Yuki</strong></a>
 </p>
 
 <p align="center">
@@ -289,7 +289,7 @@ It contains information about the project and links to the live application and 
 The live application is hosted separately:
 
 <p align="center">
-  <a href="https://yukii-ai.vercel.app/"><strong>yukii-ai.vercel.app ↗</strong></a>
+  <a href="https://yukii-ai.vercel.app/"><strong>yukii-ai.vercel.app</strong></a>
 </p>
 
 ---
